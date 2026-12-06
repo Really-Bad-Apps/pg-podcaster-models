@@ -1,0 +1,113 @@
+{
+  "recipient": {
+    "type": "solana-USDC",
+    "address": "FVen3X669xLzsi6N2V91DoiyzHzg1uAgqiT8jZ9nS96Z",
+    "split": 1,
+    "fee": false,
+    "name": "Host"
+  },
+  "envelope": {
+    "schema_version": 1,
+    "source": "guru_shim",
+    "podcast_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "feed_url": "https://publisher.example/feed.xml",
+    "validated_at": 1800000000,
+    "expires_at": 1800000300,
+    "profiles": [
+      {
+        "type": "solana-USDC",
+        "asset": "USDC",
+        "network": "solana",
+        "cluster": "mainnet-beta",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6,
+        "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "revision": 1,
+        "revision_id": "00000000-0000-4000-8000-000000000001",
+        "state": "active",
+        "payable": true,
+        "reason": null,
+        "updated_at": 1800000000,
+        "recipients": [
+          {
+            "type": "solana-USDC",
+            "address": "FVen3X669xLzsi6N2V91DoiyzHzg1uAgqiT8jZ9nS96Z",
+            "split": 1,
+            "fee": false,
+            "name": "Host"
+          }
+        ]
+      },
+      {
+        "type": "solana-SOL",
+        "asset": "SOL",
+        "network": "solana",
+        "cluster": "mainnet-beta",
+        "mint": null,
+        "decimals": 9,
+        "token_program": null,
+        "revision": 0,
+        "revision_id": null,
+        "state": "absent",
+        "payable": false,
+        "reason": "asset_disabled",
+        "updated_at": null,
+        "recipients": []
+      }
+    ]
+  },
+  "owner": {
+    "podcast_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "feed_url": "https://publisher.example/feed.xml",
+    "type": "solana-USDC",
+    "management_revision": 2,
+    "draft_revision_id": "00000000-0000-4000-8000-000000000002",
+    "draft": [
+      {
+        "type": "solana-USDC",
+        "address": "FVen3X669xLzsi6N2V91DoiyzHzg1uAgqiT8jZ9nS96Z",
+        "split": 1,
+        "fee": false,
+        "name": "Host"
+      }
+    ],
+    "published": [
+      {
+        "type": "solana-USDC",
+        "address": "FVen3X669xLzsi6N2V91DoiyzHzg1uAgqiT8jZ9nS96Z",
+        "split": 1,
+        "fee": false,
+        "name": "Host"
+      }
+    ],
+    "enabled": true,
+    "effective": {
+      "type": "solana-USDC",
+      "asset": "USDC",
+      "network": "solana",
+      "cluster": "mainnet-beta",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "decimals": 6,
+      "token_program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+      "revision": 1,
+      "revision_id": "00000000-0000-4000-8000-000000000001",
+      "state": "active",
+      "payable": true,
+      "reason": null,
+      "updated_at": 1800000000,
+      "recipients": [
+        {
+          "type": "solana-USDC",
+          "address": "FVen3X669xLzsi6N2V91DoiyzHzg1uAgqiT8jZ9nS96Z",
+          "split": 1,
+          "fee": false,
+          "name": "Host"
+        }
+      ]
+    },
+    "activation_available": true,
+    "max_recipients": 4,
+    "guru_fee_percent": 1,
+    "rss_status": "unknown"
+  }
+}
